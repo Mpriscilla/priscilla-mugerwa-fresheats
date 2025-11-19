@@ -1,0 +1,360 @@
+/* ===========================
+  GLOBAL STYLES
+   =========================== */
+body{
+    margin: 0;
+    font-family:'Poppins', sans-serif;  /* Font from Google Fonts */
+    font-weight: 700px;
+    background-repeat:no-repeat;
+    background-size: 100%;
+    color: #000000;
+    /* background-color:#e9f5f9 ; */
+}
+
+/* ===========================
+  HEADER SECTION
+   =========================== */
+header{
+    background-image:url(); /* (You can add a header image here later) */
+    background-size: cover;
+}
+
+header .topnav ul{
+    display:block;
+    padding:1.25rem;
+    font-weight: 700;
+    letter-spacing: 0.06rem;
+    color:#ffffff;
+}
+
+/* Remove bullet points */
+ul{
+    list-style-type: none;
+}
+
+/* Navigation links */
+.topnav a{
+    text-decoration: none;
+    color:#000000;
+    padding:0.88rem 1rem ;
+    font-weight: 500;
+}
+
+/* Hidden mobile links until hamburger is clicked */
+.topnav #mylinks {
+  display:none
+}
+
+/* Top nav container */
+.topnav{
+    overflow: hidden;
+    position: relative;
+    color:#ffffff;
+    display: flex;
+    padding-top: 20px ;
+    margin-top: 20px;
+}
+
+/* Logo image responsiveness */
+.topnav img {
+    max-width: 80%;
+    height: auto;
+}
+
+.active {
+    background-color:transparent ;
+}
+
+/* Navigation list */
+.topnav #top li  {
+    display: inline;
+    font-style:bold ;
+}
+
+/* Hamburger icon 
+#hamburger  {
+    display:block;
+    color: #000000;
+    cursor: pointer;
+}*/
+
+/* FontAwesome hamburger icon */
+.fa-bars:before {
+    content: "\f0c9";
+    cursor: pointer;
+}
+
+/* Search bar */
+form.example input[type=text] {
+  padding: 10px;
+  font-size: 17px;
+  border: 1px solid grey;
+  float: left;
+  width: 80%;
+  background: #f1f1f1;
+}
+
+/* ===========================
+  HEADINGS
+   =========================== */
+h1{
+    font-size: 3.12rem;
+}
+
+h2 {
+    font-size: 2.5rem;
+    color: #000000;
+    text-align: center;
+    padding:1.5rem ;
+    transition: all .4s ease;
+}
+
+h4 {
+    margin:auto ;
+    padding: 8px;
+    font-size: larger;
+}
+
+h4:hover{
+  opacity: 1;
+  color:#cda0a0;
+}
+
+/* ===========================
+  SECTIONS
+   =========================== */
+section  {
+    background-image:url(images/img-1.jpg);
+    height: auto;
+    width: 100%;
+    background-color:#ffffff;
+    background-repeat: no-repeat;
+}
+
+/* ===========================
+  INPUTS + BUTTONS
+   =========================== */
+input,
+.btn {
+  width: auto;
+  padding: 12px;
+  border: none;
+  border-radius: 4px;
+  opacity: 0.85;
+  display: inline-block;
+  font-size: 17px;
+  line-height: 20px;
+  text-decoration: none;
+}
+
+/* Hover effect */
+input:hover,
+.btn:hover {
+  opacity: 1;
+  background:#bea925;
+}
+
+.col input{
+  margin:15px;
+  padding: 20px;
+  width: auto;
+}
+
+/* Sign up / login button container */
+.row {
+  width: auto;
+  padding: 20px;
+  align-content: center;
+}
+
+/* Buttons */
+.btn {
+  background-color: rgb(132, 148, 123) ;
+  max-width: 50%;
+  color: #000000;
+  border:1px solid #000000;
+  padding-left: 30px;
+  padding-right: 30px;
+  margin-bottom:3px ;
+  position:relative;
+}
+
+/* ===========================
+  TEXT
+   =========================== */
+p{
+  width: auto;
+  text-align: left;
+  margin-top: auto;
+}
+
+/* Login section */
+#login-signup{
+  align-items:flex;
+}
+
+/* Ordered list inside container */
+.container ol {
+  color: #000000;
+  padding-bottom: 1.5rem;
+}
+
+/* ===========================
+  GRID LAYOUT (Choose a plan)
+   =========================== */
+#choose .grid div {
+  position: relative;
+  transition: all .4s ease;
+}
+
+#choose .grid img {
+  display:block;
+  max-width:100%;
+  height: auto;
+}
+
+.grid {
+  flex-wrap:wrap;
+}
+
+.grid-item {
+  flex:1 0 18.75rem;
+  margin: 0.125rem;
+}
+
+.bottom-container {
+  text-align: center;
+  border-radius: 0px 0px 4px 4px;
+}
+
+/* ===========================
+  RESPONSIVE DESIGN
+   =========================== */
+
+/* Small screens */
+@media (min-width: 300px){
+  .nav-right{
+    display: none;
+  }
+  /* #hamburger{
+    display: content;
+  } */
+  .nav-left{
+    display: none;
+  }
+}
+
+/* Large screens */
+@media (min-width: 800px) {
+  .grid{
+    display:flex;
+  }
+
+  .topnav #mylinks{
+    display:contents;
+  }
+
+  .column {
+    width: 33.33%;
+    float: left;
+  }
+
+  /*#hamburger{
+    display: none;
+  }*/
+
+  .nav-left{
+    display: contents;
+  }
+
+  .nav-right{
+    display: contents;
+  }
+}
+
+/* ===========================
+  MENU SECTION (View our Menu)
+   =========================== */
+.best {
+  margin-bottom:1.25rem;
+  border: 1px solid black;
+  box-sizing: border-box;
+}
+
+.best  p {
+  margin-top:1.25rem;
+  margin-bottom: 1.25rem;
+  color:#000000;
+  text-align:center;
+}
+
+.best p span {
+  font-weight: bold;
+}
+
+/* ===========================
+  IMAGES
+   =========================== */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ===========================
+  FOOTER
+   =========================== */
+footer {
+  text-align: center;
+  padding:6.25rem ;
+  color: #000000;
+}
+
+/* Social icons */
+.fa {
+  padding: 1.25rem;
+  font-size:2.5rem;
+  width:1.9rem;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 50%;
+}
+
+.fa:hover {
+  opacity: 0.7;
+}
+
+.fa-facebook,
+.fa-twitter,
+.fa-instagram,
+.fa-google {
+  background:rgb(132, 148, 123);
+  color: #000000;
+}
+
+#hamburger {
+    display: none; /* hide on desktop */
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    #hamburger {
+        display: block; /* show hamburger on mobile */
+    }
+    #mylinks {
+        display: none; /* hide menu by default on mobile */
+        flex-direction: column; /* stack links vertically */
+    }
+}
+
+
+/* fade-in */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease-out;
+}
+
+.fade-in.show {
+    opacity: 1;
+    transform: translateY(0);
+}

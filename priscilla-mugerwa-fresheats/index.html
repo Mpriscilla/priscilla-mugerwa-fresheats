@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Eats</title>
+
+    <!-- Link to your custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+
+<body>
+
+<!-- ===== HEADER SECTION ===== -->
+<header>
+   <nav class="topnav">
+
+  <!-- Logo -->
+  <div class="home-logo nav-custom-items">
+    <a href="#home" class="active">
+      <img src="./images/fresh-eats-logo.png" alt="Fresh Eats logo" width="400" height="75">
+    </a>
+  </div>
+
+  <!-- Hamburger button (keeps it outside the links) -->
+  <button id="hamburger" class="hamburger-btn" aria-controls="mylinks" aria-expanded="false" aria-label="Toggle navigation">
+    <i class="fa fa-bars" aria-hidden="true"></i>
+  </button>
+
+  <!-- Navigation Links -->
+  <div id="mylinks" class="menu_links nav-custom-items" role="menu">
+    <div class="nav-left" role="menuitem">
+      <a href="#How-it-works">How it works</a>
+      <a href="#Choose-a-plan">Choose a plan</a>
+      <a href="#View-our-menu">View our menu</a>
+      <a href="#login-signup">Login / Sign-up</a>
+    </div>
+
+    <div class="nav-right" role="menuitem">
+      <form class="example" action="action_page.php" role="search">
+        <input type="text" placeholder="Search.." name="search" aria-label="Search">
+      </form>
+    </div>
+  </div>
+
+</nav>
+
+    </nav>
+
+    <!-- Hero / Headline -->
+    <h1><span> Taste</span> <br> Meets <br> <span> Satisfaction</span></h1>
+
+    <!-- Old commented-out links -->
+    <!--
+    <div id="links">
+        <ul>
+            <li> <a href="How it works">How it works</a></li>
+            <li> <a href="#Choose a Plan">Choose a Plan</a></li>
+            <li> <a href="#View Our Menu">View Our Menu</a></li>
+            <li><a href="#Login/SignUp">Login/SignUp</a></li>
+        </ul>
+    </div>
+    -->
+
+</header>
+
+<main>
+
+    <!-- ===== HOW IT WORKS SECTION ===== -->
+    <section id="How-it-works" class="fade-in">
+        <div class="container">
+            <h2>How it Works</h2>
+
+            <!-- Image on the left -->
+            <div class="half-container">
+                <img src="images/how.jpg" alt="how.jpg" width="600" height="600">
+            </div>
+
+            <!-- Steps List -->
+            <ol>
+                <li>Create your account</li>
+                <li>Select plan (Premium or Normal)</li>
+                <li>Choose an upcoming date of the occasion</li>
+                <li>Make your reservation</li>
+                <li>Complete your documents</li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- ===== CHOOSE A PLAN SECTION ===== -->
+    <section id="Choose-a-plan" class="fade-in">
+        <h2>Choose a Plan</h2>
+
+        <!-- Grid of choices (first row) -->
+        <div class="grid">
+            <div class="grid-item"><img src="images/fresh-01.jpg" alt="fresh-01" width="600" height="600"><h4>Choice 1</h4></div>
+            <div class="grid-item"><img src="images/fresh-02.jpg" alt="fresh-02" width="600" height="600"><h4>Choice 2</h4></div>
+            <div class="grid-item"><img src="images/fresh-10.jpg" alt="fresh-10" width="600" height="600"><h4>Choice 3</h4></div>
+        </div>
+
+        <!-- Grid of choices (second row) -->
+        <div class="grid">
+            <div class="grid-item"><img src="images/fresh-12.jpg" alt="fresh-12" width="600" height="600"><h4>Choice 4</h4></div>
+            <div class="grid-item"><img src="images/fresh-04.jpg" alt="fresh-04" width="600" height="600"><h4>Choice 5</h4></div>
+            <div class="grid-item"><img src="images/fresh-03.jpg" alt="fresh-03" width="600" height="600"><h4>Choice 6</h4></div>
+        </div>
+    </section>
+
+    <!-- ===== VIEW OUR MENU SECTION ===== -->
+    <section id="View-our-menu" class="fade-in">
+        <h2>View our Menu</h2>
+
+        <div class="best">
+
+            <!-- Image -->
+            <div class="half-container">
+                <img src="images/image3.jpg" alt="image3" width="600" height="600">
+            </div>
+
+            <!-- Menu Description -->
+            <div class="half-container">
+                <p><span>Appetizer</span> <br>At vero eos et accusamus...</p>
+                <p><span>Entree / Main</span> <br>At vero eos et accusamus...</p>
+                <p><span>Dessert</span> <br>At vero eos et accusamus...</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== LOGIN / SIGN-UP SECTION ===== -->
+    <section id="login-signup" class="fade-in">
+        <div class="col">
+            <input type="text" name="Email" placeholder="Email" required>
+            <input type="password" name="password" placeholder="Password" required>
+            <br>
+            <a href="#">Forgot Password?</a>
+        </div>
+
+        <div>
+            <div class="row">
+                <a href="#" class="btn">Sign up</a>
+                <a href="#" class="btn">Login</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <section>
+        <footer>
+            <!-- Author / Contact -->
+            <div class="column">
+                <p>Author: Priscilla Mugerwa</p>
+                <p><a href="https://www.fresheats.online">info@fresheats.com</a></p>
+            </div>
+
+            <!-- Social Media Icons -->
+            <div class="column">
+                <a href="#" class="fa fa-facebook"></a>
+                <a href="#" class="fa fa-twitter"></a>
+                <a href="#" class="fa fa-instagram"></a>
+                <a href="#" class="fa fa-google"></a>
+            </div>
+
+            <!-- Copyright -->
+            <div class="column">
+                <p><a href="https://www.fresheats.online/"> &copy; fresheats2023</a></p>
+                <p>All Rights Reserved</p>
+            </div>
+        </footer>
+    </section>
+
+</main>
+<!--link between html and java script-->
+<script src="script.js"></script>
+
+</body>
+</html>
